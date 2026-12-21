@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.panel.recovery",
+  "tag": "v0.4.2",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8596,
+      "sha256": "7908b03ee22ab794157b8ac51c5cc48c6b94ae629bb6ea0de64eb16819a1afbd"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 227,
+      "sha256": "54132988445d8a115334775bdcd8a753d17bb6ec098fb4d9a9f6df5979e9f16d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2234,
+      "sha256": "e0d85957dd818c9c142a2c19319df85ea6c44841f0fc7be2764f693fed76030a"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2945,
+      "sha256": "594da102f905302c38da3f87a592bf667b995afdc7fed0e0106adfb4f4d0f955"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 144,
+      "sha256": "091eb9d6ccd9cdd0c5e327b810ec6eaefe330102cffa72f0b0b1d4a9666d929c"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 2888,
+      "sha256": "688ea88def868e37d90d27f41090253572dd5b13661f2af3934a792fecc2955a"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 8527,
+      "sha256": "24c1b2e628d2d0ff6366bfb6dba812f7183ac0afea3e50818a319d92b68d4f90"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "07ed9b52f41db739d4f5ecb1a4164c43c3499b3f32ff6dc9182acdefdf1d9f76.json",
+      "bytes": 26645,
+      "sha256": "07ed9b52f41db739d4f5ecb1a4164c43c3499b3f32ff6dc9182acdefdf1d9f76"
+    },
+    {
+      "path": "tenko.panel.recovery-0.4.2.tar.gz",
+      "bytes": 69218,
+      "sha256": "6631dde7023f9dad0bf48ac8c64b8c91d7d4a210be236eb29a888a14bc2e3fe3"
+    }
+  ]
+}

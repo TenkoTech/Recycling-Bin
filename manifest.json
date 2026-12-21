@@ -1,0 +1,122 @@
+{
+  "id": "tenko.panel.recovery",
+  "name": "Recycling Bin layouts",
+  "version": "0.4.2",
+  "description": "Arrange the Recycling Bin list. Group deleted items, choose their details and place Restore and Delete. Tenko restores and erases.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "recovery"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Recycling Bin layouts",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "sources",
+          "options": [
+            {
+              "value": "sources",
+              "label": "By source and folder"
+            },
+            {
+              "value": "latest",
+              "label": "By day deleted"
+            },
+            {
+              "value": "space",
+              "label": "By type, compact rows"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "type": "select",
+          "label": "First shortcut",
+          "default": "layout",
+          "options": [
+            {
+              "value": "layout",
+              "label": "Follow the layout"
+            },
+            {
+              "value": "origin",
+              "label": "Sources"
+            },
+            {
+              "value": "recent",
+              "label": "Recent deletions"
+            },
+            {
+              "value": "largest",
+              "label": "Item count"
+            },
+            {
+              "value": "dates",
+              "label": "Dates"
+            },
+            {
+              "value": "kinds",
+              "label": "File types"
+            }
+          ]
+        },
+        {
+          "id": "toolbar",
+          "type": "select",
+          "label": "Toolbar",
+          "default": "full",
+          "options": [
+            {
+              "value": "full",
+              "label": "All shortcuts in the layout"
+            },
+            {
+              "value": "compact",
+              "label": "First two shortcuts"
+            },
+            {
+              "value": "system",
+              "label": "Tenko labels and icons"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "recycling-bin",
+      "description": "Locate deleted vault items and review the available recovery actions in the Recycling Bin.",
+      "keywords": [
+        "recycling bin",
+        "recycle bin",
+        "trash",
+        "deleted files",
+        "restore deleted file",
+        "recover deleted folder"
+      ],
+      "domains": [
+        "vault",
+        "history",
+        "navigation"
+      ]
+    }
+  }
+}
