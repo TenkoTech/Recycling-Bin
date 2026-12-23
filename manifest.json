@@ -1,9 +1,24 @@
 {
   "id": "tenko.panel.recovery",
   "name": "Recycling Bin layouts",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Arrange the Recycling Bin list. Group deleted items, choose their details and place Restore and Delete. Tenko restores and erases.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault"
+    ],
+    "optional": [
+      "history",
+      "index"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
